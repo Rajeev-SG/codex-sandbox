@@ -24,7 +24,9 @@ def main() -> int:
         raise SystemExit(f"Feature flags missing from docs: {', '.join(missing_docs)}")
     if missing_env:
         raise SystemExit(
-            \"Feature flag env vars missing from .env.example: \"\n            + \", \".join(missing_env)\n+        )
+            "Feature flag env vars missing from .env.example: "
+            + ", ".join(missing_env)
+        )
     return 0
 
 
